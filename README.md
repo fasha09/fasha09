@@ -1,6 +1,6 @@
 # Halo, saya Fasha Dania ⋆˙⟡
 
-Mahasiswa Teknik Informatika semester 4 di Universitas Langlangbuana. Saya suka belajar membuat aplikasi web dan mobile, dan GitHub ini saya pakai untuk mengumpulkan proyek-proyek kuliah saya.
+Mahasiswa Teknik Informatika semester 5 di Universitas Langlangbuana. Saya suka belajar membuat aplikasi web dan mobile, dan GitHub ini saya pakai untuk mengumpulkan proyek-proyek kuliah saya.
 
 ## Tech Stack
 

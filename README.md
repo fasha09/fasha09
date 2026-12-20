@@ -3,9 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:F06292&height=220&section=header&text=Fasha%20Dania&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E2%8B%86%CB%99%E2%9F%A1%20Informatics%20Student%20%E2%8B%86%CB%99%E2%9F%A1&descSize=18&descAlignY=58" width="100%" />
 
 <a href="https://github.com/fasha09">
-  <a href="https://github.com/fasha09">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EC407A&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Fasha+Dania+%F0%9F%8C%B8;5th+Semester+Informatics+Student+%E2%8B%86%CB%99%E2%9F%A1;I+love+building+web+%26+mobile+apps+%F0%9F%92%97;Learning+a+little+more+every+day+%E2%8B%86%CB%99%E2%9F%A1" alt="Typing SVG" />
-</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EC407A&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Fasha+Dania+%DB%B6%E0%A7%8E;5th+Semester+Informatics+Student+%E2%8B%86%CB%99%E2%9F%A1;I+love+building+web+%26+mobile+apps+%E2%9D%A4%EF%B8%8E;Learning+a+little+more+every+day+%E2%8B%86%CB%99%E2%9F%A1" alt="Typing SVG" />
 </a>
 
 </div>

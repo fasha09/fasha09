@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=220&section=header&text=Fasha%20Dania&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E2%8B%86%CB%99%E2%9F%A1%20Informatics%20Student%20%E2%8B%86%CB%99%E2%9F%A1&descSize=18&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:F06292&height=220&section=header&text=Fasha%20Dania&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E2%8B%86%CB%99%E2%9F%A1%20Informatics%20Student%20%E2%8B%86%CB%99%E2%9F%A1&descSize=18&descAlignY=58" width="100%" />
 
 <a href="https://github.com/fasha09">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EC407A&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Fasha+Dania+%F0%9F%8C%B8;5th+Semester+Informatics+Student+%F0%9F%8E%80;I+love+building+web+%26+mobile+apps+%F0%9F%92%97;Learning+a+little+more+every+day+%E2%9C%A8" alt="Typing SVG" />
@@ -65,6 +65,6 @@ Here are my projects for the Mobile Programming course:
 
 *✧ Your code is your art. Showcase it proudly. ✧*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:F06292&height=120&section=footer" width="100%" />
 
 </div>

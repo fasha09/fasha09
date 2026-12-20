@@ -50,6 +50,8 @@ Here are my projects for the Mobile Programming course:
 | WebView Prototyping | A campus portal WebView app built with a two-cycle prototyping method: an initial prototype with MIT App Inventor, then developed further with React Native | [webview-prototyping](https://github.com/fasha09/webview-prototyping) |
 | Tic Tac Toe | A two-player Tic Tac Toe game built with React Native and Expo | [TicTacToeApp](https://github.com/fasha09/TicTacToeApp) |
 | Todos App | A To-Do List app with CRUD features using React Native, Expo, and Firebase Firestore | [todosapp-react-native-firebase](https://github.com/fasha09/todosapp-react-native-firebase) |
+| Field Report App | An offline field condition reporting app built with React Native (Expo), TypeScript, and local SQLite storage (`expo-sqlite`) | [LaporanLapangan](https://github.com/fasha09/LaporanLapangan) |
+| Weather Forecast | A weather forecast app built with React Native (Expo) and TypeScript, using data from the Open-Meteo API | [RamalanCuaca](https://github.com/fasha09/RamalanCuaca) |
 | Camera Timestamp | A camera app that stamps time, location, temperature, and weather onto photos using React Native, Expo, and the Open-Meteo API | [CameraTimeWeatherLocation](https://github.com/fasha09/CameraTimeWeatherLocation) |
 
 <br>

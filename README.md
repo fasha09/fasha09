@@ -10,14 +10,14 @@
 
 <br>
 
-## ۶۟ৎ About Me
+## ۶ৎ About Me
 
 I'm a 5th semester Informatics student at Universitas Langlangbuana ‎ . ݁⋆ ۶ৎ ݁˖ . ݁
 I love learning how to build web and mobile applications, and I use this GitHub to collect my coursework projects ⋆˙⟡
 
 <br>
 
-## ۶۟ৎ Tech Stack
+## ۶ৎ Tech Stack
 
 <div align="center">
 
@@ -41,7 +41,7 @@ I love learning how to build web and mobile applications, and I use this GitHub 
 
 <br>
 
-## ۶۟ৎ Featured Projects
+## ۶ৎ Featured Projects
 
 Here are my projects for the Mobile Programming course:
 
@@ -54,7 +54,7 @@ Here are my projects for the Mobile Programming course:
 
 <br>
 
-## ۶۟ৎ Let's Connect
+## ۶ৎ Let's Connect
 
 <div align="center">
 

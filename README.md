@@ -10,14 +10,14 @@
 
 <br>
 
-## 🌷 About Me
+## ۶۟ৎ About Me
 
-I'm a 5th semester Informatics student at Universitas Langlangbuana 🎀
-I love learning how to build web and mobile applications, and I use this GitHub to collect my coursework projects ✨
+I'm a 5th semester Informatics student at Universitas Langlangbuana ‎ . ݁⋆ ۶ৎ ݁˖ . ݁
+I love learning how to build web and mobile applications, and I use this GitHub to collect my coursework projects ⋆˙⟡
 
 <br>
 
-## 🎀 Tech Stack
+## ۶۟ৎ Tech Stack
 
 <div align="center">
 
@@ -41,11 +41,11 @@ I love learning how to build web and mobile applications, and I use this GitHub 
 
 <br>
 
-## 🌸 Featured Projects
+## ۶۟ৎ Featured Projects
 
 Here are my projects for the Mobile Programming course:
 
-| 🎀 Project | 📝 Description | 🔗 Link |
+| ❤︎ Project | ★ Description | ❤︎ Link |
 |:----------|:--------------|:-------|
 | WebView Prototyping | A campus portal WebView app built with a two-cycle prototyping method: an initial prototype with MIT App Inventor, then developed further with React Native | [webview-prototyping](https://github.com/fasha09/webview-prototyping) |
 | Tic Tac Toe | A two-player Tic Tac Toe game built with React Native and Expo | [TicTacToeApp](https://github.com/fasha09/TicTacToeApp) |
@@ -54,7 +54,7 @@ Here are my projects for the Mobile Programming course:
 
 <br>
 
-## 💌 Let's Connect
+## ۶۟ৎ Let's Connect
 
 <div align="center">
 
